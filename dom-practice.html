@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>DOM Practice – Lessons 9 & 10</title>
+  <style>
+    body { font-family: monospace; background: #0d1117; color: #c9d1d9; padding: 2rem; }
+    .highlight { background-color: yellow; color: #000; }
+    .container { padding: 20px; border: 1px solid #30363d; border-radius: 6px; margin-bottom: 1rem; }
+    .nav-link { color: #58a6ff; text-decoration: none; margin-right: 1rem; }
+    .error { border: 2px solid #f85149 !important; }
+    .success-msg { color: #3fb950; }
+    input { background: #161b22; color: #c9d1d9; border: 1px solid #30363d; padding: 0.4rem 0.8rem; border-radius: 4px; }
+    button { background: #238636; color: white; border: none; padding: 0.4rem 1rem; border-radius: 4px; cursor: pointer; margin: 0.2rem; }
+    button:hover { background: #2ea043; }
+    h1, h2 { color: #58a6ff; }
+    p { color: #8b949e; }
+    footer { color: #6e7681; margin-top: 1rem; border-top: 1px solid #30363d; padding-top: 0.5rem; }
+    .open-console { color: #f0883e; font-size: 0.85rem; margin-bottom: 1.5rem; }
+  </style>
+</head>
+<body>
+
+  <p class="open-console">📋 Open DevTools → Console to see all exercise output (F12)</p>
+
+  <header id="main-header">
+    <h1>DOM Practice</h1>
+    <nav>
+      <ul class="nav-list" style="list-style:none;padding:0">
+        <li><a href="#" class="nav-link">Home</a></li>
+        <li><a href="#" class="nav-link">About</a></li>
+        <li><a href="#" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <article>
+      <h2 class="title">Article Title</h2>
+      <p class="content">This is the first paragraph.</p>
+      <p class="content">This is the second paragraph.</p>
+    </article>
+
+
+<section>
+  <h2>Form Section</h2>
+  <form id="contact-form" style="display:flex;gap:0.5rem;flex-wrap:wrap;margin-top:0.5rem">
+    <input type="text" id="name" name="name" placeholder="Name">
+    <input type="email" id="email" name="email" placeholder="Email">
+    <button type="submit">Submit</button>
+  </form>
+  <div id="form-msg" class="success-msg" style="margin-top:0.5rem"></div>
+</section>
+
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026</p>
+  </footer>
+
+  <script src="dom.js"></script>
+
+</body>
+</html>
